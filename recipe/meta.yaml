@@ -1,5 +1,5 @@
 {% set name = "viztracer" %}
-{% set version = "1.1.1" %}
+{% set version = "2.0.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/viztracer-{{ version }}.tar.gz
-  sha256: dcd4b5ddcc3a40ee79a584406d984cb4d40bc3301a6c9015d8949d4445fe9346
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/viztracer-{{ version }}.tar.gz
+  sha256: 7d8563bb50134287f0162405a69b9ca772f3a115f8db8b58cfcf7671efb0c8c3
 
 build:
   number: 0
